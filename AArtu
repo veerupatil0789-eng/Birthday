@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+body {
+  background:#300030;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+  padding-top:40px;
+}
+.h {
+  position:absolute;
+  width:12px;
+  height:12px;
+  background:pink;
+  transform:rotate(45deg);
+  opacity:0.8;
+  animation:f 5s linear infinite;
+}
+.h:before, .h:after {
+  content:'';
+  position:absolute;
+  width:12px;
+  height:12px;
+  background:pink;
+  border-radius:50%;
+}
+.h:before { top:-6px; }
+.h:after { left:6px; }
+
+@keyframes f {
+  0% { bottom:0; opacity:1; }
+  100% { bottom:600px; opacity:0; }
+}
+</style>
+</head>
+<body>
+
+<h1>Happy Birthday My Aartu Darling ❤️</h1>
+<p>You are the sweetest part of my life.</p>
+
+<script>
+function heart() {
+  let h = document.createElement("div");
+  h.className = "h";
+  h.style.left = Math.random() * window.innerWidth + "px";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+}
+setInterval(heart, 300);
+</script>
+
+</body>
+</html>
